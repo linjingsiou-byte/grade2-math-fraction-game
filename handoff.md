@@ -3,26 +3,26 @@
 > 任何 Agent、任何電腦接手前**必讀**；收工時**必更新**。本檔只放交接必需的精簡資訊，詳細脈絡放 Obsidian（若有 L3）。
 
 ## ⏯️ 目前做到哪
-完成國小二年級《分數魔法烘焙屋》**【親師雙視角網站特色與教學導覽手冊】**（含線上圖文預覽版與 Word 專書手冊）：
+完成烘焙屋 1.0 線上部署啟用與入口傳送門連結修正：
 
-1. **8 大黃金教學鷹架瞬間 `@2x` 高解析截圖擷取與視覺防裁切檢核**：
-   - 透過 Puppeteer 自動化觸發並定格擷取首頁大廳、🔮 魔法分數儀（常駐單位 1 視覺錨定與綠橘雙色單位詞）、🔍 平分小偵探（📐 魔法疊疊看動態重疊驗證）、🧑‍🍳 點心魔法師、🐻 貪吃熊比大小、⚔️ 雙人烘焙對決（三欄式一屏全覽競技場＋3.0 秒思考緩衝）、🤖 單人 AI 挑戰賽（森林外送搶單賽＋防挫折安全閥）、📖 魔法烘焙秘笈等 8 張代表性畫面，逐張通過零裁切、零疊字檢核。
-2. **雙受眾（國小教師 × 學生家長）深度解析與 Word 專書產製**：
-   - 對齊 108 課綱 `N-2-10` 條目與二年級四大典型分數迷思（忽略平分前提、分子分母顛倒、「個/條」與「份/塊」單位混淆、分母愈大覺得愈大），撰寫教師課堂調度解析、家長零挫折陪伴指南與每關專屬「💬 親子共學黃金提問」。
-   - 於專案根目錄產出符合全域 $\ge 12\text{pt}$ 字型規範與版本號管理之 `分數魔法烘焙屋_網站特色與教學導覽手冊_v1.docx`。
+1. **啟用二年級 1.0 GitHub Pages 部署**：
+   - 為本專案儲存庫 `linjingsiou-byte/grade2-math-fraction-game`（`main` 分支）正式開啟 GitHub Pages，線上網址 `https://linjingsiou-byte.github.io/grade2-math-fraction-game/` 已建置上線並驗證 `200 OK`。
+2. **修正入口傳送門 1.0 連結錯誤並重新部署**：
+   - 上層入口傳送門（`fraction-magic-bakery-portal`）的 `portal_assets/js/portal.js` 原先將 `btn-link-v1` 誤指到 `fraction-bakery-game`（內容為 4.0），已修正指向 `grade2-math-fraction-game`，並於傳送門 `index.html` 加入 `portal.js?v=1.1` 清除快取，已推送並完成線上部署（commit `66d2fd0`）。
 
 ## 🚦 目前狀態
-- 網站主程式（`index.html`, `css/style.css`, `js/app.js`）與 QA 腳本（`scripts/qa-audit.js`）100% 穩定正常。
-- 親師導覽手冊 `分數魔法烘焙屋_網站特色與教學導覽手冊_v1.docx` 已生成於專案目錄下，可直接列印或發送給教師與家長。
+- 烘焙屋 1.0 網站主程式（`index.html`, `css/style.css`, `js/app.js`）、QA 腳本（`scripts/qa-audit.js`）與親師導覽手冊（`分數魔法烘焙屋_網站特色與教學導覽手冊_v1.docx`）100% 穩定正常。
+- 入口傳送門與 1.0 ~ 5.0 五個年級子站之線上 GitHub Pages 跳轉皆正常運作。
 
 ## ➡️ 下一步
-1. 可直接將網站與親師導覽手冊交付二年級課堂試教及親師共學推廣。
+1. 可直接將傳送門網址（`https://linjingsiou-byte.github.io/fraction-magic-bakery-portal/`）與親師導覽手冊交付二年級課堂試教及親師共學推廣。
 2. 後續若需擴充更多二年級分數生活題型或教師自訂出題模式，可自「階段九」接續開發。
 
 ## ⚠️ 注意事項
+- 舊儲存庫 `fraction-bakery-game` 線上內容實際為 4.0 版，二年級 1.0 版請一律使用 `grade2-math-fraction-game`。
 - 修改或重新生成 Word 手冊時，請務必遵守全域規範：所有文字 $\ge 12\text{pt}$，並採自動遞增版本號（`_v2.docx`、`_v3.docx`），嚴禁覆蓋舊檔。
 
 ## 🕐 最後更新
-- 時間：2026-11-04 23:06
+- 時間：2026-12-11 15:15
 - 更新者：Google Antigravity @ LAPTOP-C73KGKMS
 - Git push：✅ 已推至 `linjingsiou-byte/grade2-math-fraction-game`

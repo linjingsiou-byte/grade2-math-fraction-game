@@ -20,6 +20,7 @@
 - 2026-10-30：執行 fraction-game-qa-pipeline 全維度體檢評測，完成 Emoji 語音清洗、字型全面 ≧12pt、Esc 快捷鍵等優化，七大維度 100% 綠燈 PASS
 - 2026-11-03：依照上層共用手冊 DUEL_BATTLE_STANDARD_SPEC.md 完成雙人對決模式標準化重構（3.0 秒思考倒數、Capture 防偷跑晃動警示、C5-E5-G5 開搶叮咚音、First-Correct-Wins 率先答對獲勝）與三欄式一屏全覽競技場重構
 - 2026-11-04：執行 fraction-game-guide-pipeline 完成《分數魔法烘焙屋_網站特色與教學導覽手冊_v1.docx》親師雙視角專書手冊與 8 張 @2x 黃金教學瞬間高解析截圖
+- 2026-12-11：啟用本專案 GitHub Pages 線上部署（`https://linjingsiou-byte.github.io/grade2-math-fraction-game/`），並修正入口傳送門 `fraction-magic-bakery-portal` 之烘焙屋 1.0 連結錯指 4.0 問題
 
 ## 目標與路線圖
 - [x] 階段一：建立情境互動核心與基礎切分動畫（單人模式）
@@ -54,7 +55,7 @@
 | 層級 | 平台 | 位置 | 讀取時機 |
 |------|------|------|---------|
 | L1 | 本地（專案資料夾） | `AGENTS.md`＋`handoff.md` | 每個 session |
-| L2 | GitHub | `linjingsiou-byte/grade2-math-fraction-game` (公開 repo) | 指定時 |
+| L2 | GitHub | `linjingsiou-byte/grade2-math-fraction-game`（Pages：`https://linjingsiou-byte.github.io/grade2-math-fraction-game/`） | 指定時 |
 | L3 | Obsidian | <未啟用｜本環境無 Obsidian MCP> | 有需要時 |
 
 ## 工作約定
